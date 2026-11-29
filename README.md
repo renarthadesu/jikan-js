@@ -317,3 +317,4 @@ src/
   licensors, themes, demographics anime) memang tidak diekspos API resmi
   MAL, jadi selalu `null`/`[]` walau sumbernya `official_api`.
 # jikan-js
+# jikan-js
