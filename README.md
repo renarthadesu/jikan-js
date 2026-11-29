@@ -316,3 +316,4 @@ src/
 - Field API resmi ≠ field Jikan 100% — beberapa data (favorites, producers,
   licensors, themes, demographics anime) memang tidak diekspos API resmi
   MAL, jadi selalu `null`/`[]` walau sumbernya `official_api`.
+# jikan-js
