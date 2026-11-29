@@ -1,0 +1,19 @@
+{
+  "name": "jikan-rest-js",
+  "version": "1.0.0",
+  "description": "Unofficial JS/Express reimplementation of jikan-rest, backed by SQLite cache, proxying the public Jikan v4 API so response payloads match the original byte-for-byte.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "purge-cache": "node src/cli/purge-cache.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3"
+  }
+}
